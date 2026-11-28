@@ -1065,9 +1065,11 @@ solicitud_referencia,
 carga_peligrosa, 
 usuario,
 id_empresa_registro,
-id_proveedor,
-id_empleado_aut
+id_proveedor = 0,
+id_empleado_aut = 0,
   ) {
+	const proveedorId = Number(id_proveedor) || 0;
+    const empleadoAutId = Number(id_empleado_aut) || 0;
     const query = `Exec dbo.SP_UPD_SYNC_VIAJE_SOLICITUD  
 ${id_viaje_solicitud},   
 ${id_empleado},   
@@ -1129,8 +1131,8 @@ null,
 null,
 null,
 null,
-${id_proveedor},
-${id_empleado_aut},
+${proveedorId},
+${empleadoAutId},
 null,
 null,
 null,

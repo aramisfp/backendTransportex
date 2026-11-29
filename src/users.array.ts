@@ -42,7 +42,7 @@ export const myArray = [
  {
     name: 'EMDOM_VEN',
     Server: '195-88-56-196.us-mi-cloud-xip.com',
-    Port: '1433',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Emdom',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -50,7 +50,7 @@ export const myArray = [
  {
     name: 'GRAFER_ARG',
     Server: '195-88-56-196.us-mi-cloud-xip.com',
-    Port: '1433',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Grafer',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -66,7 +66,7 @@ export const myArray = [
  {
     name: 'OVER_ARG',
     Server: '195-88-56-196.us-mi-cloud-xip.com',
-    Port: '1433',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Over',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -114,7 +114,7 @@ export const myArray = [
  {
     name: 'TRESUR_CHI',
     Server: '195-88-56-196.us-mi-cloud-xip.com',
-    Port: '1433',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Tresur',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -154,7 +154,7 @@ export const myArray = [
  {
     name: 'MENSERCA',
     Server: '195-88-56-196.us-mi-cloud-xip.com',
-    Port: '1433',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Menserca',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -178,7 +178,7 @@ export const myArray = [
    {
     name: 'LINCE_BOL',
     Server: '195-88-56-196.us-mi-cloud-xip.com',
-    Port: '1433',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Lince',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -218,7 +218,7 @@ export const myArray = [
    {
     name:'RIOVUELTAS_ARG',
     Server:'195-88-56-196.us-mi-cloud-xip.com',
-    Port:'1433',
+    Port:'15433',
     Database:'DB_TRANSPORTEX_RioVueltas',
     UserID:'usr_movil',
     UserPwd:'Tran5p0rt3X_2008tlf',
@@ -250,7 +250,7 @@ export const myArray = [
    {
     name:'WETRA_VEN',
     Server:'195-88-56-196.us-mi-cloud-xip.com',
-    Port:'1433',
+    Port:'15433',
     Database:'DB_TRANSPORTEX_Wetra',
     UserID:'usr_movil',
     UserPwd:'Tran5p0rt3X_2008tlf',
@@ -258,17 +258,9 @@ export const myArray = [
  {
     name:'PROPORCA_VEN',
     Server:'195-88-56-196.us-mi-cloud-xip.com',
-    Port:'1433',
+    Port:'15433',
     Database:'DB_TRANSPORTEX_Proporca',
     UserID:'usr_movil',
     UserPwd:'Tran5p0rt3X_2008tlf',
-    },     	  	   
- {
-    name:'PRUEBA_PUERTO',
-    Server:'ec2-13-59-22-63.us-east-2.compute.amazonaws.com',
-    Port:'15433',
-    Database:'DB_TRANSPORTEX_Pruebas',
-    UserID:'usr_movil',
-    UserPwd:'Tran5p0rt3X_2008tlf',
-    },     	  	   
+    },     	  	    	  	   
 ];

@@ -186,6 +186,21 @@ x.Nombre_Empleado asc`;
     const result = await this.general(object, query);
     return result;
   }
+
+ async empleadosaut(object, ID_Empresa_Sesion) {
+    const query = `SELECT distinct empleado.ID_Empleado,   
+empleado.nombre + ' ' +  empleado.apellido as Nombre_Empleado
+FROM empleado WITH (NOLOCK) inner join cargo WITH (NOLOCK) on empleado.id_cargo = cargo.id_cargo
+WHERE empleado.activo = 1    
+and cargo.tipo = 'E' 
+and empleado.id_empresa_registro = ${ID_Empresa_Sesion}
+union all
+select null as ID_Empleado, '(Ninguno)' as Nombre_Empleado
+order by 2 asc`;
+    const result = await this.general(object, query);
+    return result;
+  }
+	
   async novedades(object, ID_Empleado, todas, ID_Empresa_Sesion) {
     const query = `select ID_Actividad_Novedad, Vehiculo_Identificador_Primario, Empleado_Solicitud, Fecha_Solicitud, 
 	Empleado_Asignacion, Fecha_Asignacion,  

@@ -345,6 +345,17 @@ export class DataController {
     const result = this.dataService.empleados(filteredArray, ID_Empleado, ID_Empresa_Sesion);
     return result;
   }
+
+    @Get('empleadosaut')
+  async consultaEmpleadosaut(
+    @Query('client') userName: string,
+    @Query() { ID_Empresa_Sesion }: { ID_Empresa_Sesion: number },
+  ) {
+    const filteredArray = myArray.filter((obj) => obj.name === userName);
+    const result = this.dataService.empleadosaut(filteredArray, ID_Empresa_Sesion);
+    return result;
+  }
+
   @Post('uploadedFile')
   @UseInterceptors(FileInterceptor('file'))
   async uploadedFile(

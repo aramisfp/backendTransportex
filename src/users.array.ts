@@ -89,8 +89,8 @@ export const myArray = [
   },            
  {
     name: 'TLI_SAL',
-    Server: 'ec2-3-144-154-187.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_TLI',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -137,8 +137,8 @@ export const myArray = [
   },        
  {
     name: 'FRANGOS_VEN',
-    Server: 'ec2-3-144-154-187.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Frangos',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',

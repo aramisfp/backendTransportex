@@ -33,9 +33,9 @@ export const myArray = [
   },  
   {
     name: 'MADECO_MEX',
-    Server: 'ec2-3-17-135-176.us-east-2.compute.amazonaws.com',
-    Port: '1433',
-    Database: 'DB_TRANSPORTEX',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
+    Database: 'DB_TRANSPORTEX_Madeco',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
   },  
@@ -169,8 +169,8 @@ export const myArray = [
   },        
    {
     name: 'BIA_HON',
-    Server: 'ec2-3-17-135-176.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_BIA',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',

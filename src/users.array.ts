@@ -25,8 +25,8 @@ export const myArray = [
   },  
   {
     name: 'EVEREST',
-    Server: 'ec2-13-58-51-60.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Everest',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',

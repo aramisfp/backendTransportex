@@ -161,8 +161,8 @@ export const myArray = [
   },      
  {
     name: 'GPSERVICIOS_VEN',
-    Server: 'ec2-3-12-198-81.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_GPServicios',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -241,8 +241,8 @@ export const myArray = [
     },     	  	   
    {
     name:'RIBA_PAN',
-    Server:'ec2-3-12-198-81.us-east-2.compute.amazonaws.com',
-    Port:'1433',
+    Server:'195-88-56-196.us-mi-cloud-xip.com',
+    Port:'15433',
     Database:'DB_TRANSPORTEX_Riba',
     UserID:'usr_movil',
     UserPwd:'Tran5p0rt3X_2008tlf',

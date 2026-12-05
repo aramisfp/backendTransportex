@@ -225,8 +225,8 @@ export const myArray = [
     },     	  	   
    {
     name:'GRUPOFERGA_VEN',
-    Server:'ec2-3-142-236-131.us-east-2.compute.amazonaws.com',
-    Port:'1433',
+    Server:'195-88-56-196.us-mi-cloud-xip.com',
+    Port:'15433',
     Database:'DB_TRANSPORTEX_Ferga',
     UserID:'usr_movil',
     UserPwd:'Tran5p0rt3X_2008tlf',

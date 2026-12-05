@@ -73,8 +73,8 @@ export const myArray = [
   },          
  {
     name: 'LOGIEXPRESS_VEN',
-    Server: 'ec2-3-147-7-31.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Logiexpress',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -121,8 +121,8 @@ export const myArray = [
   },         
  {
     name: 'RAINCA_VEN',
-    Server: 'ec2-3-147-7-31.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX_Rainca',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
@@ -233,8 +233,8 @@ export const myArray = [
     },     	  	   
    {
     name:'LAND_VEN',
-    Server:'ec2-3-147-7-31.us-east-2.compute.amazonaws.com',
-    Port:'1433',
+    Server:'195-88-56-196.us-mi-cloud-xip.com',
+    Port:'15433',
     Database:'DB_TRANSPORTEX_Land',
     UserID:'usr_movil',
     UserPwd:'Tran5p0rt3X_2008tlf',

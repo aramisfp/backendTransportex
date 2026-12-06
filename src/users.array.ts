@@ -105,8 +105,8 @@ export const myArray = [
   },   
  {
     name: 'TERMICON_CR',
-    Server: 'ec2-3-16-14-20.us-east-2.compute.amazonaws.com',
-    Port: '1433',
+    Server: '195-88-56-196.us-mi-cloud-xip.com',
+    Port: '15433',
     Database: 'DB_TRANSPORTEX',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',

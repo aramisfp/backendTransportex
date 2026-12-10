@@ -107,7 +107,7 @@ export const myArray = [
     name: 'TERMICON_CR',
     Server: '195-88-56-196.us-mi-cloud-xip.com',
     Port: '15433',
-    Database: 'DB_TRANSPORTEX',
+    Database: 'DB_TRANSPORTEX_Termicon',
     UserID: 'usr_movil',
     UserPwd: 'Tran5p0rt3X_2008tlf',
   },       
